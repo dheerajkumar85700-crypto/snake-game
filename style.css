@@ -1,0 +1,115 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(circle, #245b36, #071c10);
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.screen {
+    width: 95%;
+    max-width: 500px;
+    padding: 20px;
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #a6ff85;
+    text-shadow: 0 0 12px #35ff54;
+}
+
+button, select {
+    padding: 12px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+button {
+    background: #42c75a;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #269b40;
+}
+
+.score-board {
+    display: flex;
+    justify-content: space-around;
+    margin: 12px;
+    font-size: 18px;
+}
+
+#gameCanvas {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    margin: 15px auto;
+    border: 5px solid #7b4b24;
+    border-radius: 12px;
+    background: #a5c878;
+    box-shadow: 0 0 25px #000;
+}
+
+#message {
+    margin: 10px;
+    color: #c9ff9d;
+}
+
+.mobile-controls {
+    margin: 15px;
+}
+
+.mobile-controls button {
+    width: 60px;
+    height: 50px;
+    font-size: 22px;
+    margin: 4px;
+    touch-action: none;
+}
+
+.game-over-title {
+    color: #ff5555;
+    animation: pulse 1s infinite alternate;
+}
+
+@keyframes pulse {
+    from {
+        transform: scale(1);
+    }
+    to {
+        transform: scale(1.08);
+    }
+}
+
+@media (min-width: 768px) {
+    .mobile-controls {
+        display: none;
+    }
+}
+
+@media (max-width: 450px) {
+    .screen {
+        padding: 8px;
+    }
+
+    button {
+        padding: 10px 15px;
+    }
+}
+

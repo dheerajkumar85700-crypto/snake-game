@@ -1,0 +1,65 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Realistic Snake Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="startScreen" class="screen">
+        <h1>🐍 Snake Adventure</h1>
+        <p>Eat frogs and grow your snake!</p>
+
+        <label for="difficulty">Choose Difficulty</label>
+        <select id="difficulty">
+            <option value="easy">Easy</option>
+            <option value="medium" selected>Medium</option>
+            <option value="hard">Hard</option>
+        </select>
+
+        <button id="playBtn">Play Game</button>
+        <p>🏆 High Score: <span id="highScore">0</span></p>
+    </div>
+
+    <div id="gameScreen" class="screen" style="display:none;">
+        <h1>🐍 Snake Adventure</h1>
+
+        <div class="score-board">
+            <span>Score: <span id="score">0</span></span>
+            <span>Best: <span id="gameHighScore">0</span></span>
+        </div>
+
+        <button id="musicBtn">🔊 Music ON</button>
+
+        <canvas id="gameCanvas" width="400" height="400"></canvas>
+
+        <p id="message">Eat the frogs to grow!</p>
+
+        <div class="mobile-controls">
+            <button id="upBtn">⬆️</button>
+            <div>
+                <button id="leftBtn">⬅️</button>
+                <button id="downBtn">⬇️</button>
+                <button id="rightBtn">➡️</button>
+            </div>
+        </div>
+
+        <button id="restartBtn">Restart</button>
+    </div>
+
+    <div id="gameOverScreen" class="screen" style="display:none;">
+        <h1 class="game-over-title">GAME OVER!</h1>
+        <p>Your Score: <span id="finalScore">0</span></p>
+        <p>🏆 Best Score: <span id="finalHighScore">0</span></p>
+
+        <button id="playAgainBtn">Play Again</button>
+        <button id="homeBtn">Main Menu</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
